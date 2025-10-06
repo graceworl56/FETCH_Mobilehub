@@ -1,0 +1,71 @@
+
+{
+  "outdated": [
+    {
+      "brand": "Nokia",
+      "model": "3310",
+      "price": 45,
+      "image": "./img/phones/nokia-3310.jpg"
+      
+    },
+    {
+      "brand": "BlackBerry",
+      "model": "Key2",
+      "price": 199
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S10",
+      "price": 299
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 8",
+      "price": 249
+    },
+    {
+      "brand": "Motorola",
+      "model": "Razor V3",
+      "price": 79
+    }
+  ],
+  "new": [
+    {
+      "brand": "Apple",
+      "model": "iPhone 15 Pro",
+      "price": 999
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 15 Pro Max",
+      "price": 1199
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S24",
+      "price": 899
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S24 Ultra",
+      "price": 1299
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 8",
+      "price": 699
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 8 Pro",
+      "price": 999
+    
+    },
+    {
+      "brand": "OnePlus",
+      "model": "12",
+      "price": 799
+      
+    }
+  ]
+}
